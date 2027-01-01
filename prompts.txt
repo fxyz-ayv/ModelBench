@@ -1,0 +1,3 @@
+Explain an elliptical orbit in three sentences.
+Write a Python function that returns the median of a list of numbers.
+Summarize the differences between a moon and a planet.
